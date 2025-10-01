@@ -85,7 +85,7 @@ export default function RAGAIChatBotPage() {
           RAG WeatherNews Chatbot
         </h1>
         <div className="card mx-20">
-          <div className="card-body bg-gray-800 h-dvh p-5 rounded-2xl">
+          <div className="card-body bg-gray-800 min-h-screen p-5 rounded-2xl">
             <div className="searchBar-container mb-5">
               <form
                 onSubmit={handleSend}
@@ -112,11 +112,11 @@ export default function RAGAIChatBotPage() {
                   <ChatCard data={[message.response, index]} />
                 </div>
               ))}
-                {isLoading && (
+              {isLoading && (
                 <div className="flex justify-start">
                   <TypingIndicator />
                 </div>
-                )}
+              )}
             </div>
           </div>
         </div>
